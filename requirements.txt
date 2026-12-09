@@ -1,0 +1,7 @@
+numpy
+Pillow
+pygame>=2.6
+glfw
+PyOpenGL
+PyOpenGL_accelerate
+PyWavefront

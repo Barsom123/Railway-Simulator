@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "description": "Game-tuned multibody parameters matched to the original V9 rolling-stock meshes. Coupler stiffness/damping are tuned to limit visible slack oscillation. Values are engineering starting points, not measured Egyptian rolling-stock specifications. The locomotive length is matched to the original V9 mesh envelope (4.83 longitudinal scene units at 5 m/unit).",
+  "couplers": {
+    "passenger_drawgear": {
+      "rest_gap_m": 0.32,
+      "slack_m": 0.012,
+      "stiffness_n_m": 4000000.0,
+      "damping_n_s_m": 520000.0,
+      "max_force_n": 450000.0,
+      "max_extension_m": 0.06,
+      "max_compression_m": 0.04
+    }
+  },
+  "vehicles": {
+    "V9_DIESEL_LOCOMOTIVE": {
+      "kind": "locomotive",
+      "mass_kg": 112000.0,
+      "length_m": 24.15,
+      "bogie_spacing_m": 12.5,
+      "axle_spacing_m": 2.8,
+      "wheel_radius_m": 0.52,
+      "davis_a_n": 2800.0,
+      "davis_b_ns_m": 55.0,
+      "davis_c_ns2_m2": 8.0,
+      "service_brake_decel_m_s2": 0.85,
+      "emergency_brake_decel_m_s2": 1.15,
+      "roll_natural_frequency_hz": 1.4,
+      "roll_damping_ratio": 0.72,
+      "pitch_natural_frequency_hz": 1.8,
+      "pitch_damping_ratio": 0.85,
+      "coupler": "passenger_drawgear"
+    },
+    "V9_PASSENGER_COACH": {
+      "kind": "coach",
+      "mass_kg": 42000.0,
+      "length_m": 23.75,
+      "bogie_spacing_m": 17.0,
+      "axle_spacing_m": 2.5,
+      "wheel_radius_m": 0.46,
+      "davis_a_n": 1600.0,
+      "davis_b_ns_m": 30.0,
+      "davis_c_ns2_m2": 4.0,
+      "service_brake_decel_m_s2": 0.85,
+      "emergency_brake_decel_m_s2": 1.15,
+      "roll_natural_frequency_hz": 1.4,
+      "roll_damping_ratio": 0.72,
+      "pitch_natural_frequency_hz": 1.8,
+      "pitch_damping_ratio": 0.85,
+      "coupler": "passenger_drawgear"
+    }
+  },
+  "consists": {
+    "V9_DIESEL_7_COACH": [
+      "V9_DIESEL_LOCOMOTIVE",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH",
+      "V9_PASSENGER_COACH"
+    ]
+  }
+}

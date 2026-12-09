@@ -1,0 +1,43 @@
+
+newmtl glass
+Ns 934.139832
+Ka 0.709220 0.709220 0.709220
+Kd 0.75 0.85 0.90
+Ks 0.20 0.20 0.20
+Ke 0.0 0.0 0.0
+Ni 1.45
+d 1.0
+illum 2
+map_Kd ../texture-palette.png
+
+newmtl light
+Ns 360.0
+Ka 1.0 1.0 1.0
+Kd 0.80 0.80 0.80
+Ks 0.30 0.30 0.30
+Ke 0.0 0.0 0.0
+Ni 1.0
+d 1.0
+illum 2
+
+newmtl metallic
+Ns 765.465210
+Ka 0.458177 0.458177 0.458177
+Kd 1.0 1.0 1.0
+Ks 0.30 0.30 0.30
+Ke 0.0 0.0 0.0
+Ni 1.45
+d 1.0
+illum 2
+map_Kd ../texture-palette.png
+
+newmtl texture
+Ns 203.409531
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.15 0.15 0.15
+Ke 0.0 0.0 0.0
+Ni 1.45
+d 1.0
+illum 2
+map_Kd ../texture-palette.png

@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "route": "RAMSES-BASHTIL-GIZA",
+  "items": [
+    {
+      "type": "points",
+      "style": "curve",
+      "p0": [
+        0.0,
+        1706.1726413215533
+      ],
+      "p1": [
+        5.000001572957904,
+        1799.1755178883925
+      ],
+      "points_id": "P01",
+      "route_selected": false
+    },
+    {
+      "type": "track",
+      "style": "curve",
+      "p0": [
+        10.5,
+        7304.0
+      ],
+      "p1": [
+        125.0,
+        7593.0
+      ]
+    },
+    {
+      "type": "points",
+      "style": "curve",
+      "p0": [
+        0.0,
+        7125.485992701926
+      ],
+      "p1": [
+        10.5,
+        7304.0
+      ],
+      "points_id": "P02",
+      "route_selected": true
+    },
+    {
+      "type": "track",
+      "style": "curve",
+      "p0": [
+        29.25,
+        2751.0
+      ],
+      "p1": [
+        32.5,
+        2271.0
+      ]
+    }
+  ]
+}
