@@ -1,6 +1,7 @@
 # Railway Simulator 
 
 Egypt Railway Simulator is a 3D diesel train simulator and railway layout editor written in Python. Drive a passenger train on the 13 km Ramses–Bashtil–Giza route, or use the F6 builder to add branches, stations, roads, and bridges. The same saved layout is available in Driver Mode, the 3D builder, and the 2D plan.
+https://github.com/user-attachments/assets/c7877e19-0096-43ce-8d0f-8bf3bb65a420
 ## Features
 
 - **Train dynamics.** The locomotive models traction, rolling resistance, service braking, and emergency braking. The coaches follow the rail path with individual bogie and wheel positions. Coupler forces and spacing are calculated as the consist moves through curves.
